@@ -42,16 +42,16 @@ JWKS1 = {
             "kid": "3",
             "alg": "HS512",
             "k": "aWFteWV0YW5vdGhlcnN5bW1ldHJpY2tleWZvcmVuY3J5cHRpb25hbmRkZWNyeXB0aW9uYW5kbXVzdGJl"
-            "cmVhbGx5bG9uZw==",
+            "cmVhbGx5bG9uZw",
         },  # is iamyetanothersymmetrickeyforencryptionanddecryptionandmustbereallylong base64 encoded
         {
             "kty": "EC",
             "key_ops": ["sign", "verify"],
             "kid": "4",
             "crv": "P-256",
-            "x": "PTTjIY84aLtaZCxLTrG_d8I0G6YKCV7lg8M4xkKfwQ4=",
-            "y": "ank6KA34vv24HZLXlChVs85NEGlpg2sbqNmR_BcgyJU=",
-            "d": "9GJquUJf57a9sev-u8-PoYlIezIPqI_vGpIaiu4zyZk=",
+            "x": "PTTjIY84aLtaZCxLTrG_d8I0G6YKCV7lg8M4xkKfwQ4",
+            "y": "ank6KA34vv24HZLXlChVs85NEGlpg2sbqNmR_BcgyJU",
+            "d": "9GJquUJf57a9sev-u8-PoYlIezIPqI_vGpIaiu4zyZk",
         },
         {
             "kty": "EC",
